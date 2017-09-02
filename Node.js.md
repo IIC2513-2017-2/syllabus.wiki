@@ -1,6 +1,6 @@
 # Node.js
 
-La versión de Node.js que usaremos este semestre es la 8.2.x (8.2.1 en el momento de escribir esta guía).
+La versión de Node.js que usaremos este semestre es la 8.4.x (8.4.0 en el momento de escribir esta guía).
 
 ## Instalación
 

@@ -4,7 +4,9 @@ Hay varias herramientas que necesitarás para este curso. Aquí te daremos algun
 * [Herramientas](#herramientas)
   * [Generalidades](#generalidades)
   * [Git](#git)
-  * [Ruby](#ruby)
+  * [Node.js](#nodejs)
+  * [PostgreSQL](#postgresql)
+* [Comenzando el desarrollo](#comenzando-el-desarrollo)
 
 # Ambiente a utilizar
 

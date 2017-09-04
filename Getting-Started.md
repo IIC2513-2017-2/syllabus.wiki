@@ -57,4 +57,4 @@ Otra recomendación adicional es realizar el setup de [Homebrew Cask](https://ca
 
 # Comenzando el desarrollo
 
-Revisa [la sección correspondiente](Comenzando-el-desarrollo.md) para saber más sobre el *template* de proyecto que utilizaremos y algunos tips para que comiences a construir tu aplicación!
+Revisa [la sección correspondiente](Comenzando-el-desarrollo) para saber más sobre el *template* de proyecto que utilizaremos y algunos tips para que comiences a construir tu aplicación!

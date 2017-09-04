@@ -77,7 +77,13 @@ Y la aplicación quedará corriendo en el puerto 3000, así que puedes accederla
 Para desarrollo es muy útil que la aplicación que estás ejecutando se de cuenta cuando modificas archivos y no tengas que terminar y comenzar el servidor con cada cambio que hagas. Para ello está instalado `nodemon` como dependencia de desarrollo (`devDependencies`). Puedes correr la aplicación con monitoreo de cambios de archivos ejecutando
 
 ```sh
-nodemon
+yarn dev
+```
+
+o, directamente
+
+```js
+nodemon index.js
 ```
 
 ## Creando un primer modelo
@@ -138,4 +144,3 @@ module.exports = router;
 Ahora sólo te queda crear el archivo `src/views/ongs/index.html.ejs` y generar alguna vista con el lenguaje de _templating_ [EJS](https://www.npmjs.com/package/ejs), teniendo presente que la variable `ongs`, arreglo de varias instancias del modelo `Ong`, estará disponible para que la uses dentro del template.
 
 Para entender todo lo relacionado a definir rutas revisa la documentación de [koa-router](https://github.com/alexmingoia/koa-router/tree/master/), el _package_ que estamos usando para ello.
-

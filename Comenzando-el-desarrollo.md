@@ -4,7 +4,7 @@ Tanto el proyecto que iremos desarrollando en clases como los proyectos que real
 
 El _template_ tiene una serie de archivos en el directorio raíz que configuran aspectos generales del proyecto pero que normalmente no deberían necesitar alterar. Su trabajo estará concentrado principalmente dentro del directorio `src`. A continuación explicaremos cada uno de los archivos y directorios dentro de `src`.
 
-## app.js
+## app.js
 
 En este archivo se construye la aplicación *koa* y se le configuran los _middlewares_ generales (que se aplicarán a cualquier _request_). Si necesitan agregar algún otro _middleware_ de carácter general pueden hacerlo aquí.
 
@@ -16,7 +16,7 @@ Es el lugar en donde se declara y configura el _router_ principal (que finalment
 
 Configuración de la base de datos a la que se conectará su aplicación.
 
-## migrations
+## migrations
 
 En este directorio irán agregando todas las migraciones que sea necesario realizar en su base de datos. Una migración es, en esencia, un objeto que contiene un método `up` y un método `down`. El primero controlará los cambios que se ejecutarán en la base de datos, mientras que el segundo una manera de revertirlos (aunque esto no siempre será factible). Un ejemplo simple: `up` crea una tabla nueva, `down` hará `drop` de aquella tabla.
 
@@ -80,7 +80,7 @@ Para desarrollo es muy útil que la aplicación que estás ejecutando se de cuen
 nodemon
 ```
 
-## Creando un primer modelo
+## Creando un primer modelo
 
 Tu aplicación tendrá muchos [modelos](http://docs.sequelizejs.com/manual/tutorial/models-definition.html), con diferentes [asociaciones](http://docs.sequelizejs.com/manual/tutorial/associations.html) entre sí (1-1, 1-N, N-1, N-N). Así que vamos a crear el primero de ellos.
 

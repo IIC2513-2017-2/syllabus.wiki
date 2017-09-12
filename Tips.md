@@ -17,7 +17,7 @@ Para manejar estas variables existen varias alternativas:
 
 ### direnv
 
-> `direnv` is an environment switcher for the shell. It knows how to hook into bash, zsh, tcsh and fish shell to load or unload environment variables depending on the current directory. This allows project-specific environment variables without cluttering the ~/.profile file. ((direnv/direnv)[https://github.com/direnv/direnv])
+> `direnv` is an environment switcher for the shell. It knows how to hook into bash, zsh, tcsh and fish shell to load or unload environment variables depending on the current directory. This allows project-specific environment variables without cluttering the ~/.profile file. ([direnv/direnv](https://github.com/direnv/direnv))
 
 [`direnv`](https://github.com/direnv/direnv) es una herramienta de consola que en el cambio de directorio busca la presencia de un archivo `.envrc`, en caso de existir lo ejecuta y carga en una sub-consola bash, la que contendrá en nuestro caso las variables entorno.
 
@@ -26,6 +26,6 @@ Para manejar estas variables existen varias alternativas:
 
 ### dotenv
 
-> Dotenv is a zero-dependency module that loads environment variables from a `.env` file into [`process.env`](https://nodejs.org/docs/latest/api/process.html#process_process_env). Storing configuration in the environment separate from code is based on [The Twelve-Factor App](http://12factor.net/config) methodology. ((motdotla/dotenv)[https://github.com/motdotla/dotenv])
+> Dotenv is a zero-dependency module that loads environment variables from a `.env` file into [`process.env`](https://nodejs.org/docs/latest/api/process.html#process_process_env). Storing configuration in the environment separate from code is based on [The Twelve-Factor App](http://12factor.net/config) methodology. ([motdotla/dotenv](https://github.com/motdotla/dotenv))
 
 [`dotenv`](https://github.com/motdotla/dotenv) es un módulo que programáticamente lee el archivo `.env` y carga los valores a `process.env`, es importante recalcar que hay que ejecutar la función `config()` lo antes posible en la ejecución del programa.

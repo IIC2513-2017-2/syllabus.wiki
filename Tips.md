@@ -19,7 +19,7 @@ Para manejar estas variables existen varias alternativas:
 
 > `direnv` is an environment switcher for the shell. It knows how to hook into bash, zsh, tcsh and fish shell to load or unload environment variables depending on the current directory. This allows project-specific environment variables without cluttering the ~/.profile file. ([direnv/direnv](https://github.com/direnv/direnv))
 
-[`direnv`](https://github.com/direnv/direnv) es una herramienta de consola que en el cambio de directorio busca la presencia de un archivo `.envrc`, en caso de existir lo ejecuta y carga en una sub-consola bash, la que contendrá en nuestro caso las variables entorno.
+[`direnv`](https://github.com/direnv/direnv) es una herramienta de consola que en el cambio de directorio busca la presencia de un archivo `.envrc`, en caso de existir lo ejecuta y carga en una sub-consola bash, la que contendrá en nuestro caso las variables de entorno.
 
 [Revisa el siguiente video como ejemplo de su funcionamiento:
 ![Video direnv](https://i.imgur.com/kdUqfU6.png)](https://vid.me/NFkeL)

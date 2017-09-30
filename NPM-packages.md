@@ -10,6 +10,7 @@
 - [koa-session](https://github.com/koajs/session)
 - [sequelize](https://github.com/sequelize/sequelize)
 - [sequelize-cli](https://github.com/sequelize/cli)
+- [moment.js](https://momentjs.com)
 
 # No permitidos
 

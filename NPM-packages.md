@@ -11,6 +11,7 @@
 - [sequelize](https://github.com/sequelize/sequelize)
 - [sequelize-cli](https://github.com/sequelize/cli)
 - [moment.js](https://momentjs.com)
+- [uuid](https://www.npmjs.com/package/uuid)
 
 # No permitidos
 
